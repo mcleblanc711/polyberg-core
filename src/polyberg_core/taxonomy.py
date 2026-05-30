@@ -32,7 +32,7 @@ Reconciliation with live data (verified 2026-05-29):
 
 from __future__ import annotations
 
-from enum import Enum
+from enum import StrEnum
 
 __all__ = [
     "Assistant",
@@ -44,7 +44,7 @@ __all__ = [
 ]
 
 
-class OracleType(str, Enum):
+class OracleType(StrEnum):
     """How a market resolves — the post-mortem's headline edge variable.
 
     The April–May dump found edge tracks oracle type, not topic: objective
@@ -56,7 +56,7 @@ class OracleType(str, Enum):
     HYBRID = "hybrid"  # statement OR a consensus-of-reporting fallback
 
 
-class ThesisBucket(str, Enum):
+class ThesisBucket(StrEnum):
     """Coarse trade theme. Fixes the registry's single-value ``thesis_bucket``
     and gives the post-mortem a stable grouping key."""
 
@@ -68,7 +68,7 @@ class ThesisBucket(str, Enum):
     OTHER = "other"
 
 
-class Project(str, Enum):
+class Project(StrEnum):
     """Verbatim from ``polyberg-polygraph/ledger/enums.py::PROJECTS``."""
 
     GEO_OIL = "GEO_OIL"
@@ -79,7 +79,7 @@ class Project(str, Enum):
     CASH = "CASH"
 
 
-class ExitReason(str, Enum):
+class ExitReason(StrEnum):
     """Why a position closed — separates structural losses from tactical ones.
 
     The dump attributed 68% of May losses to the May 5–6 forced cash-flow
@@ -93,7 +93,7 @@ class ExitReason(str, Enum):
     RESOLUTION = "resolution"
 
 
-class Assistant(str, Enum):
+class Assistant(StrEnum):
     """Verbatim from ``polyberg-polygraph/ledger/enums.py::ASSISTANTS``."""
 
     GPT = "GPT"
@@ -102,7 +102,7 @@ class Assistant(str, Enum):
     USER = "USER"
 
 
-class Attribution(str, Enum):
+class Attribution(StrEnum):
     """Verbatim from ``polyberg-polygraph/ledger/enums.py::ATTRIBUTIONS``."""
 
     DIRECT_RECOMMENDATION = "DIRECT_RECOMMENDATION"

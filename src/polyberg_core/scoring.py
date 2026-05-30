@@ -188,7 +188,7 @@ def _validate(forecasts: Sequence[float], outcomes: Sequence[int]) -> None:
 def brier_score(forecasts: Sequence[float], outcomes: Sequence[int]) -> float:
     """Mean squared error of probabilistic forecasts against {0, 1} outcomes."""
     _validate(forecasts, outcomes)
-    return sum((p - o) ** 2 for p, o in zip(forecasts, outcomes)) / len(forecasts)
+    return sum((p - o) ** 2 for p, o in zip(forecasts, outcomes, strict=True)) / len(forecasts)
 
 
 def brier_decomposition(
